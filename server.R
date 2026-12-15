@@ -187,6 +187,7 @@ shinyServer(function(input, output, session) {
       "deflYear2select",
       label = "GDP Deflator Year:",
       choices = c(
+        "2025" = 2025,
         "2024" = 2024,
         "2023" = 2023,
         "2022" = 2022,
