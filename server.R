@@ -128,6 +128,7 @@ shinyServer(function(input, output, session) {
       "deflYearselect",
       label = "GDP Deflator Year:",
       choices = c(
+        "2025" = 2025,
         "2024" = 2024,
         "2023" = 2023,
         "2022" = 2022,
@@ -460,7 +461,7 @@ shinyServer(function(input, output, session) {
       )
       dollar <- ifelse(grepl('$', dat$ylab, fixed = T), '$', '')
 
-      val = formatC(x, format = 'f', dig = rounding, big.mark = ',')
+      val <- formatC(x, format = 'f', dig = rounding, big.mark = ',')
 
       return(val)
     }
